@@ -1,0 +1,6 @@
+{
+  "name": "Maison Dorée — Fine & Rare Champagne",
+  "description": "A legacy in every pour. Curated vintage champagnes, single-parcel Grand Cru cuvées, and gold-preserved collector allocations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
