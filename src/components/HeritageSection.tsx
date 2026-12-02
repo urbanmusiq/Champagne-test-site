@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { HERITAGE_PILLARS } from '../data/champagnes';
+import { champagneAsset, HERITAGE_PILLARS } from '../data/champagnes';
 import { ChampagneImage } from './ChampagneImage';
 
 export const HeritageSection: React.FC = () => {
@@ -19,7 +19,7 @@ export const HeritageSection: React.FC = () => {
             <div className="col-span-7 overflow-hidden border border-[#E4DCCF] bg-white">
               <div className="aspect-[4/5]">
                 <ChampagneImage
-                  src="/assets/aistudio/04-gold-bottle-detail_eeef0f21.png"
+                  src={champagneAsset('/assets/aistudio/04-gold-bottle-detail_eeef0f21.png')}
                   alt="Gold foil champagne capsule with gilded vine leaves and amber light"
                   cropStyle="editorial-cover"
                 />
@@ -29,7 +29,7 @@ export const HeritageSection: React.FC = () => {
             <div className="col-span-5 flex flex-col justify-between gap-4">
               <div className="aspect-[4/5] overflow-hidden border border-[#E4DCCF] bg-white">
                 <ChampagneImage
-                  src="/assets/aistudio/06-gold-textured-bottle-and-glasses_5d629a2a.png"
+                  src={champagneAsset('/assets/aistudio/06-gold-textured-bottle-and-glasses_5d629a2a.png')}
                   alt="Hand-hammered gold champagne bottle beside two crystal flutes"
                   cropStyle="editorial-cover"
                 />
