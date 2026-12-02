@@ -36,6 +36,9 @@ export interface ChampagneProduct {
   formats: ChampagneFormat[];
 }
 
+export const champagneAsset = (path: string): string =>
+  import.meta.env.BASE_URL + path.replace(/^\\/+/, '');
+
 export const CHAMPAGNE_CATALOG: ChampagneProduct[] = [
   {
     id: 'cristal-2009',
@@ -50,8 +53,8 @@ export const CHAMPAGNE_CATALOG: ChampagneProduct[] = [
     packaging: 'UV-Shielded Gold Coffret',
     priceEur: 395,
     availabilityNote: 'Cellar Allocation',
-    primaryImage: '/assets/aistudio/01-gold-cristal-bottle-and-box_ab2255d2.png',
-    secondaryImage: '/assets/aistudio/04-gold-bottle-detail_eeef0f21.png',
+    primaryImage: champagneAsset('/assets/aistudio/01-gold-cristal-bottle-and-box_ab2255d2.png'),
+    secondaryImage: champagneAsset('/assets/aistudio/04-gold-bottle-detail_eeef0f21.png'),
     imageCropStyle: 'studio-contain',
     shortSummary:
       'Sun-drenched 2009 vintage framed in Roederer’s signature clear crystal bottle and protective gold presentation box.',
@@ -78,7 +81,7 @@ export const CHAMPAGNE_CATALOG: ChampagneProduct[] = [
     packaging: 'Numbered Solid Walnut Case',
     priceEur: 740,
     availabilityNote: '3,750 Bottles Produced',
-    primaryImage: '/assets/aistudio/02-dark-champagne-walnut-box_ca4ff4b0.png',
+    primaryImage: champagneAsset('/assets/aistudio/02-dark-champagne-walnut-box_ca4ff4b0.png'),
     imageCropStyle: 'crop-left-edge',
     shortSummary:
       'From a single enclosed one-hectare parcel in Mareuil-sur-Aÿ, vinified in oak and presented in a hand-rubbed walnut box.',
@@ -104,7 +107,7 @@ export const CHAMPAGNE_CATALOG: ChampagneProduct[] = [
     packaging: 'Ivory Parchment Gift Box',
     priceEur: 265,
     availabilityNote: 'Grand Cru Library',
-    primaryImage: '/assets/aistudio/03-white-label-champagne-bottle_b87cfd93.png',
+    primaryImage: champagneAsset('/assets/aistudio/03-white-label-champagne-bottle_b87cfd93.png'),
     imageCropStyle: 'studio-contain',
     shortSummary:
       'Composed exclusively from Côte des Blancs Grand Cru Chardonnay in the electric, crystalline 2008 harvest.',
@@ -131,8 +134,8 @@ export const CHAMPAGNE_CATALOG: ChampagneProduct[] = [
     packaging: 'Hand-Hammered Gold Bottle & Suede Coffret',
     priceEur: 520,
     availabilityNote: 'Gold Edition',
-    primaryImage: '/assets/aistudio/08-gold-bottle-and-presentation-box_6bf91eb1.png',
-    secondaryImage: '/assets/aistudio/06-gold-textured-bottle-and-glasses_5d629a2a.png',
+    primaryImage: champagneAsset('/assets/aistudio/08-gold-bottle-and-presentation-box_6bf91eb1.png'),
+    secondaryImage: champagneAsset('/assets/aistudio/06-gold-textured-bottle-and-glasses_5d629a2a.png'),
     imageCropStyle: 'studio-contain',
     shortSummary:
       'Encased in sculpted gold metalwork to eliminate light strike entirely while aging undisturbed in deep chalk cellars.',
@@ -158,7 +161,7 @@ export const CHAMPAGNE_CATALOG: ChampagneProduct[] = [
     packaging: 'Hammered Silver Magnum & Camel Coffret',
     priceEur: 690,
     availabilityNote: '150cl Magnum',
-    primaryImage: '/assets/aistudio/07-silver-bottle-and-presentation-box_58697ee7.png',
+    primaryImage: champagneAsset('/assets/aistudio/07-silver-bottle-and-presentation-box_58697ee7.png'),
     imageCropStyle: 'crop-bottom-caption',
     shortSummary:
       'Large-format magnum clad in hammered silver armor, preserving pristine Chardonnay vibrancy for celebratory service.',
@@ -184,7 +187,7 @@ export const CHAMPAGNE_CATALOG: ChampagneProduct[] = [
     packaging: 'Charcoal Lacquer Presentation Box',
     priceEur: 310,
     availabilityNote: 'Itération N°25',
-    primaryImage: '/assets/aistudio/05-champagne-pouring-hero_7d5fac3c.png',
+    primaryImage: champagneAsset('/assets/aistudio/05-champagne-pouring-hero_7d5fac3c.png'),
     imageCropStyle: 'hero-pour',
     shortSummary:
       'A master assemblage of three complementary declared vintages—2008, 2007, and 2006—rested twelve years on lees.',
