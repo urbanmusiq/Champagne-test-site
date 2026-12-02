@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages serves this repository at /Champagne-test-site/.
+    base: '/Champagne-test-site/',
     plugins: [
       react(),
       tailwindcss(),
