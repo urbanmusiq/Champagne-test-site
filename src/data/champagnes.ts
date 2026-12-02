@@ -37,7 +37,7 @@ export interface ChampagneProduct {
 }
 
 export const champagneAsset = (path: string): string =>
-  import.meta.env.BASE_URL + path.replace(/^\\/+/, '');
+  import.meta.env.BASE_URL + path.replace(/^\/+/, '');
 
 export const CHAMPAGNE_CATALOG: ChampagneProduct[] = [
   {
