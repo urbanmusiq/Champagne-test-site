@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
+import { champagneAsset } from '../data/champagnes';
 
 export const HeroSection: React.FC = () => {
   return (
@@ -48,7 +49,7 @@ export const HeroSection: React.FC = () => {
           {/* Right Pouring Champagne Showcase */}
           <div className="relative min-h-[340px] lg:col-span-6 lg:min-h-[580px] overflow-hidden">
             <img
-              src="/assets/aistudio/05-champagne-pouring-hero_7d5fac3c.png"
+              src={champagneAsset('/assets/aistudio/05-champagne-pouring-hero_7d5fac3c.png')}
               alt="Sommelier pouring Grand Siècle rare champagne into a crystal flute"
               referrerPolicy="no-referrer"
               className="h-[115%] w-full object-cover object-top"
